@@ -24,7 +24,34 @@ Search terms: Fujifilm X100T custom firmware, X100T film simulation recipes, Fuj
 | `docs/SD卡使用说明-简明版.md` | 给实际拿相机拍照的人看的一页上手说明 |
 | `docs/使用说明.md` | v0.9.8 功能说明：菜单、边框/日期、EXIF 配方字段、启动数据 |
 | `docs/白柔与对焦.md` | 白柔档位、估焦与景深辅助说明（对应 v0.9.7 引入的功能） |
+| `docs/versions.md` | **版本演进**：v0.6 → v0.9.8 每个版本的功能说明与模拟器截图 |
+| `docs/versions/` | 各版本截图原图（模拟器画面与 JPEG 成片示例） |
 | `LICENSE` | GPL-2.0 |
+
+## 版本演进与模拟器截图
+
+每个版本的主题、改动要点与模拟器截图见 **[docs/versions.md](docs/versions.md)**。全部截图来自本地相机模拟器（合成色卡场景），不是实机拍摄。
+
+| 版本 | 主题 | 一句话变化 | 截图 |
+| --- | --- | --- | --- |
+| v0.6 | SD 胶片模拟 | 18 款胶片，电脑网页调颗粒/光晕/漏光，启动文件瘦身 | [菜单](docs/versions/v06/v06-gr-menu.png) · [Q](docs/versions/v06/v06-q-gr.png) |
+| v0.7 | 对焦辅助 | M 档显示预设距离、超焦距与景深范围 | [S/H 提示](docs/versions/v07/v07-focus-snap.png) · [超焦距](docs/versions/v07/v07-focus-hyper.png) |
+| v0.8 | 电影画幅 | 图像尺寸新增 2.35:1、2.39:1、65:24、17:6 | [尺寸菜单](docs/versions/v08/v08-image-size.png) |
+| v0.9 | 机内特效与配方 | 特效与 32 组配方进相机菜单，取景实时遮幅 | [菜单 6](docs/versions/v09/v09-menu6.png) · [遮幅取景](docs/versions/v09/v09-5207-live-235.png) |
+| v0.9.1 | 快速启动 | 启动文件从 20.5 MB 压到 12.8 MB | [就绪取景](docs/versions/v091/v091-ready.png) |
+| v0.9.2 | 画幅菜单修复 | 修掉 L 1:1 → L 2.35:1 可能卡死 | [2.35:1](docs/versions/v092/v092-menu-235.png) · [17:6](docs/versions/v092/v092-menu-176.png) |
+| v0.9.3 | 实时遮幅修正 | 半按快门时遮幅不再消失 | [修正前](docs/versions/v093/v093-before-half-no-mask.png) · [修正后](docs/versions/v093/v093-half-masked.png) |
+| v0.9.4 | 启动再压缩 | 启动文件再降到 10.6 MB | [取景](docs/versions/v094/v094-shot-live.png) |
+| v0.9.5 | Q 菜单图标 | 7 个 Q 图标换短名（GR+ / GR− / 5207 …） | [GR+](docs/versions/v095/v095-q-gr-plus.png) · [GR−](docs/versions/v095/v095-q-gr-minus.png) |
+| v0.9.6 | 彩色名称框与黑柔 | 800T / 5207 彩色标题栏，黑柔 4 档 | [800T](docs/versions/v096/v096-800t-title.png) · [黑柔](docs/versions/v096/v096-black-mist-menu.png) |
+| v0.9.7 | 白柔与估焦辅助 | 白柔、估焦距离、景深显示、近距提示 | [对焦菜单](docs/versions/v097/v097-focus-menu.png) · [白柔](docs/versions/v097/v097-white-mist-menu.png) |
+| v0.9.8 | 边框、日期与 EXIF 配方 | 胶片边框、日期水印、EXIF 记录参数，启动优化 | [菜单](docs/versions/v098/v098-menu.png) · [齿孔+橙日期](docs/versions/v098/v098-film-demo.jpg) · [白边+白日期](docs/versions/v098/v098-white-demo.jpg) |
+
+v0.9.8 模拟器输出示例（4896 像素原图）：
+
+| 2.35:1 · 齿孔边框 · 橙色日期 | 3:2 · 白边 · 白色日期 |
+| --- | --- |
+| ![齿孔边框与橙色日期](docs/versions/v098/v098-film-demo.jpg) | ![白边与白色日期](docs/versions/v098/v098-white-demo.jpg) |
 
 ## 快速开始（给拿到卡的人）
 
