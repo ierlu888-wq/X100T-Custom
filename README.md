@@ -8,6 +8,12 @@
 > - 只适用于 X100T 1.11 与已能运行 v0.9.6 的那张原 32 GB 卡，**不要用于其他机型、固件或其他卡**。
 > - 本仓库不含原厂启动文件备份或原厂固件；核心包内附的 X100T 说明书 PDF 仅为方便使用者对照按键与菜单，版权归富士胶片所有。
 
+## English
+
+X100T-Custom is a community SD-card boot experiment for the **Fujifilm X100T (firmware 1.11)**. Booted from a prepared SD card with the Fn1 + rear command dial gesture, it adds selectable **film simulation recipes** (18 looks, 32 recipe slots), **film borders** (white, black, sprocket), an orange or white **date stamp**, **white mist** diffusion at 1/8, 1/4 and 1/2, plus **focus-distance and depth-of-field assist** to the camera's own menus. JPEG output is tagged with the active recipe in EXIF UserComment. The camera's internal firmware is never flashed.
+
+Search terms: Fujifilm X100T custom firmware, X100T film simulation recipes, FujiMod X100T, SD card boot, film border JPEG, date watermark, white mist filter, focus peaking alternative, GPL-2.0.
+
 ## 仓库内容
 
 | 路径 | 说明 |
