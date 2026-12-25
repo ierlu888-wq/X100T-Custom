@@ -1,4 +1,4 @@
-# X100T-Custom · X100T 1.11 SD 启动扩展固件 v1.0.2
+# X100T-Custom · X100T 1.11 SD 启动扩展固件 v1.0.3（肤色测试版）
 
 面向 **富士 X100T（固件 1.11）** 的 SD 卡启动扩展项目：从 SD 卡临时加载自制启动文件（**不刷写相机内部固件**），在机身原有菜单里加入 **24 款胶片模拟、完整 10 参数机内配方（R01–R32 含白平衡与 WB 偏移）、50mm/70mm 硬件数码增距、半档扩展高光/阴影色调（-2.0 ~ +4.0）、胶片边框、日期水印、黑/白柔与估焦景深辅助**。基于 FujiMod 启动工具思路的独立适配，GPL-2.0-or-later。
 
@@ -12,7 +12,7 @@
 ## 快速上手（3 步搞定）
 
 1. **只放 2 个文件到 SD 卡根目录**
-   - 下载并解压 `dist/X100T-v102-core.zip`，把里面的 **`ffboot.bin`** 和 **`ffsys.bin`** 直接复制到 SD 卡**根目录**（与 `DCIM` 同级）即可。
+   - 下载并解压 `dist/X100T-v103-core.zip`，把里面的 **`ffboot.bin`** 和 **`ffsys.bin`** 直接复制到 SD 卡**根目录**（与 `DCIM` 同级）即可。
    - **不需要**去找 `XAFXA.BIN`、`X8FXA.BIN`、`X7FXA.BIN`、`X6FXA.BIN` 等文件——那些是相机开机运行后**自动生成**的配置存档，压缩包里本来就没有。
 2. **首次冷启动（看清按键）**
    - 如相机之前开过「高性能 / 快速启动」，建议先**拔一下电池再装回**，确保彻底冷启动。
@@ -37,8 +37,8 @@ X100T-Custom is a community SD-card boot extension for the **Fujifilm X100T (fir
 
 | 路径 | 说明 |
 | --- | --- |
-| `dist/X100T-v102-core.zip` | 运行所需的最小集合：`ffboot.bin`、`ffsys.bin`、`X100T说明书.pdf`、`快速上手说明.md` |
-| `source/X100T-Source-v102.zip` | 完整源码与各阶段（v6–v23）构建记录、单元测试与模拟器证据，GPL-2.0-or-later |
+| `dist/X100T-v103-core.zip` | 运行所需的最小集合：`ffboot.bin`、`ffsys.bin`、`X100T说明书.pdf`、`快速上手说明.md` |
+| `source/X100T-Source-v103.zip` | 完整源码与各阶段（v6–v24）构建记录、单元测试与模拟器证据，GPL-2.0-or-later |
 | `docs/快速上手说明.md` | **新手一页上手说明**（只需放 2 个文件、按键图解、默认关特效与速度说明） |
 | `docs/使用说明.md` | v1.0.2 完整功能说明：新增三大硬件功能、菜单快捷键、实测速度与验证状态 |
 | `docs/白柔与对焦.md` | 白柔档位、估焦与景深辅助说明 |
@@ -59,7 +59,8 @@ X100T-Custom is a community SD-card boot extension for the **Fujifilm X100T (fir
 | v0.9.9 | 速度修复与优化 | 修复 GR+/GR-/5207 默认慢特效 Bug；行缓冲 + 可分离滤波提速 | — |
 | v1.0.0 | 三大 0 ms 硬件新功能 | 完整 10 参数机内配方（含色温 K 与 WB 偏移）、50/70mm 数码增距 + 亮框、半档高光/阴影扩展（-2.0 ~ +4.0） | [50mm 亮框](docs/versions/v102/Tele50-live.png) · [70mm 亮框](docs/versions/v102/Tele70-live.png) · [配方样张](docs/versions/v102/Recipe-demo.JPG) |
 | v1.0.1 | 默认关特效 + SIMD 深度提速 | 冷启动默认关闭全部软件特效；ARMv7-R SIMD/DSP 加速 3.4×–5.5×；真机实测通过 | — |
-| **v1.0.2** | **24 款纯硬件胶片模拟（当前版）** | **新增 ETERNA、漂白效果、ACROS、柯达 Portra 400 / Ektar 100 / Gold 200（0 ms 硬件 ISP + 专属彩色名称框）** | [ETERNA](docs/versions/v102/Eterna-menu.png) · [Portra 400](docs/versions/v102/Portra400-menu.png) · [ACROS](docs/versions/v102/Acros-demo.JPG) |
+| v1.0.2 | 24 款纯硬件胶片模拟 | 新增 ETERNA、漂白效果、ACROS、柯达 Portra 400 / Ektar 100 / Gold 200（0 ms 硬件 ISP + 专属彩色名称框） | [ETERNA](docs/versions/v102/Eterna-menu.png) · [Portra 400](docs/versions/v102/Portra400-menu.png) · [ACROS](docs/versions/v102/Acros-demo.JPG) |
+| **v1.0.3** | **肤色测试版（0 ms 硬件白点归零）** | **全部 13 款扩展胶片硬件色彩矩阵强制白点零漂移，保护肤色不发绿/发青/发黄（0 ms 零耗时，欢迎实拍反馈）** | — |
 
 ---
 
@@ -68,7 +69,7 @@ X100T-Custom is a community SD-card boot extension for the **Fujifilm X100T (fir
 | 文件 | 大小 | SHA-256 |
 | --- | ---: | --- |
 | `ffsys.bin` | 1,024 B | `385b6ae154b9b805802f52ee9c2ee7291bcdcb752a57ed40e7cda1d5f73c3765` |
-| `ffboot.bin` (v1.0.2) | 10,373,632 B | `c64265da028c28cb634eeacf3aa8a645e505255f04d58d9bfc7f8bcc4431d163` |
+| `ffboot.bin` (v1.0.3 肤色测试版) | 10,373,632 B | `02894beae68c69e5c1938ca48ce8a3bf8655fe8214be7a1aa80261920c065643` |
 
 ## 许可
 
