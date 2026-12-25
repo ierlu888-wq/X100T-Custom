@@ -69,7 +69,7 @@ X100T-Custom is a community SD-card boot extension for the **Fujifilm X100T (fir
 | 文件 | 大小 | SHA-256 |
 | --- | ---: | --- |
 | `ffsys.bin` | 1,024 B | `385b6ae154b9b805802f52ee9c2ee7291bcdcb752a57ed40e7cda1d5f73c3765` |
-| `ffboot.bin` (v1.0.3 肤色测试版) | 10,373,632 B | `02894beae68c69e5c1938ca48ce8a3bf8655fe8214be7a1aa80261920c065643` |
+| `ffboot.bin` (v1.0.3 肤色测试版) | 10,373,632 B | `9a7aa3291b99f3387871711992258839e72be091afb428e44a569b0ac8eb975b` |
 
 ## 许可
 
