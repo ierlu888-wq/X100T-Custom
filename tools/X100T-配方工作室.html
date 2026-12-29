@@ -1,0 +1,245 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>X100T 配方工作室</title>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0b0c0f;
+  --card:rgba(20,22,28,.90);
+  --card-2:#101217;
+  --border:rgba(255,255,255,.10);
+  --border-hi:rgba(255,255,255,.22);
+  --text:#f2f4f8;
+  --silver:#c4cad4;
+  --muted:#87909e;
+  --red:#e50020;
+  --red-hi:#ff2945;
+  --gold:#d8b074;
+  --gold-bg:rgba(52,39,24,.72);
+}
+*{box-sizing:border-box}
+html,body{min-height:100%}
+body{
+  margin:0;
+  background:
+    radial-gradient(ellipse 80% 45% at 50% 0%,rgba(255,255,255,.07),transparent 70%),
+    linear-gradient(90deg,
+      rgba(255,255,255,.00) 0%, rgba(255,255,255,.045) 7%, rgba(255,255,255,.00) 14%,
+      rgba(255,255,255,.03) 26%, rgba(255,255,255,.00) 35%, rgba(255,255,255,.055) 52%,
+      rgba(255,255,255,.00) 64%, rgba(255,255,255,.035) 79%, rgba(255,255,255,.00) 90%,
+      rgba(255,255,255,.05) 96%, rgba(255,255,255,.00) 100%),
+    linear-gradient(180deg,#121419 0%,#0b0c0f 55%,#090a0d 100%);
+  background-attachment:fixed;
+  color:var(--text);
+  font:15px/1.55 "Microsoft YaHei UI","PingFang SC",sans-serif;
+}
+header,.row,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{
+  background:rgba(12,14,18,.92);
+  backdrop-filter:blur(12px);
+  border-top:2px solid var(--red);
+  border-bottom:1px solid var(--border);
+  padding:16px 4vw;
+  position:sticky;top:0;z-index:20;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-x{font:700 22px/1 "Bahnschrift","Segoe UI",sans-serif;letter-spacing:1.5px;color:#fff}
+.brand-dot{display:inline-block;width:5px;height:18px;background:var(--red);border-radius:1px}
+header strong{font-size:19px;letter-spacing:1px;color:var(--silver);font-weight:700}
+small,.muted{color:var(--muted);font-size:13px}
+header small{
+  color:#ead0a4;
+  background:var(--gold-bg);
+  border:1px solid rgba(216,176,116,.48);
+  padding:3px 10px;border-radius:5px;
+  font:600 12px/1.3 "Bahnschrift","Microsoft YaHei UI",sans-serif;
+  letter-spacing:.6px;
+}
+button,select{
+  font:inherit;color:var(--text);
+  border:1px solid var(--border);
+  border-radius:8px;padding:8px 14px;
+  background:#1b1e25;cursor:pointer;
+  transition:background .15s,border-color .15s,box-shadow .15s,color .15s;
+}
+button:hover:not(:disabled){border-color:var(--border-hi);background:#252933;color:#fff}
+button:disabled{opacity:.38;cursor:default}
+.primary{
+  background:linear-gradient(180deg,var(--red-hi),var(--red));
+  border-color:rgba(255,90,110,.55);
+  color:#fff;font-weight:700;
+  box-shadow:0 4px 14px rgba(229,0,32,.28);
+}
+.primary:hover:not(:disabled){
+  background:linear-gradient(180deg,#ff3d56,#f00022);
+  border-color:#ff7888;
+  box-shadow:0 6px 20px rgba(229,0,32,.42);
+}
+.grow{flex:1}
+main{width:min(1250px,94%);margin:22px auto 34px}
+nav{margin-bottom:16px}
+#app{display:grid;grid-template-columns:238px 1fr;gap:20px}
+aside,article,details{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:14px;padding:22px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 18px 40px rgba(0,0,0,.45);
+}
+article{position:relative;overflow:hidden}
+article::before{
+  content:"";position:absolute;left:24px;right:24px;top:0;height:2px;
+  background:linear-gradient(90deg,var(--red),rgba(229,0,32,.15) 60%,transparent);
+}
+aside{padding:14px;align-self:start;position:sticky;top:76px}
+#list{overflow:auto;max-height:72vh;padding-right:4px}
+#list::-webkit-scrollbar{width:6px}
+#list::-webkit-scrollbar-track{background:transparent}
+#list::-webkit-scrollbar-thumb{background:rgba(255,255,255,.16);border-radius:3px}
+#list::-webkit-scrollbar-thumb:hover{background:rgba(255,255,255,.28)}
+#list button{
+  display:flex;gap:12px;align-items:center;width:100%;
+  border:1px solid transparent;border-left:3px solid transparent;
+  background:transparent;text-align:left;padding:9px 11px;margin-bottom:3px;border-radius:7px;
+  color:var(--silver);
+}
+#list button:hover{background:rgba(255,255,255,.05);color:#fff}
+#list b{font:600 13px/1 "Bahnschrift",monospace;color:var(--muted)}
+#list .current{
+  background:linear-gradient(90deg,rgba(229,0,32,.26),rgba(229,0,32,.07));
+  border-color:rgba(229,0,32,.32);
+  border-left:3px solid var(--red);
+  color:#fff;
+}
+#list .current b{color:#ff7b8a}
+#list span{font-size:13px}
+.gold{color:var(--gold);text-shadow:0 0 8px rgba(216,176,116,.35)}
+h1,h2,h3,p{margin:0}
+h1{
+  font-size:27px;letter-spacing:.6px;
+  background:linear-gradient(180deg,#ffffff 0%,#cfd5df 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+h3{
+  font-size:14px;letter-spacing:.8px;color:#fff;
+  padding:2px 0 2px 10px;margin:22px 0 12px;
+  border-left:3px solid var(--red);border-top:0;
+}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+label{font-size:12.5px;color:var(--muted);letter-spacing:.3px}
+select{
+  display:block;width:100%;margin-top:5px;
+  color:var(--text);background:var(--card-2);
+  border-color:rgba(255,255,255,.12);
+}
+select:hover{border-color:rgba(255,255,255,.26)}
+select option{background:#12141a;color:#f2f4f8}
+#msg{font-size:14px;color:var(--silver);flex:1;min-width:220px}
+#blank{
+  background:rgba(255,255,255,.03);
+  border:1px dashed rgba(255,255,255,.14);
+  padding:34px;border-radius:12px;margin-top:22px;text-align:center;
+}
+#blank p{color:var(--muted);margin:10px 0 18px}
+p{margin:10px 0;color:var(--silver)}
+details{margin:18px 0}
+summary{cursor:pointer;font-weight:700;color:#fff;letter-spacing:.4px}
+#notice{
+  padding:11px 15px;
+  background:var(--gold-bg);
+  border:1px solid rgba(216,176,116,.38);
+  color:#f2d8ad;border-radius:10px;margin-bottom:14px;font-size:14px;
+}
+button:focus-visible,select:focus-visible{outline:2px solid var(--red-hi);outline-offset:2px}
+footer{font-size:13px;color:var(--muted);padding-top:4px;border-top:1px solid rgba(255,255,255,.07)}
+@media(max-width:820px){#app{grid-template-columns:1fr}aside{position:static}#list{max-height:185px}.grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+<header><div class="brand"><span class="brand-x">X100T</span><span class="brand-dot"></span><strong>配方工作室</strong></div><small>X100T 1.11 · v1.0.4</small><div class="grow"></div><button id="open" class="primary">导入相机配置</button><input id="files" hidden type="file" multiple accept=".BIN,.bin"></header>
+<main><div id="notice">当前是演示数据。请同时导入卡上的 A、B 配置副本，修改仅保存在本页内存。</div>
+<nav><div id="msg" role="status"></div><button id="undo">撤销</button><button id="backup">备份原件</button><button id="save" class="primary">导出双副本 ZIP</button></nav>
+<div id="app"><aside><div class="row" style="margin:4px 4px 12px"><strong class="grow">配方槽位</strong><button id="filter">仅收藏</button></div><div id="list"></div></aside>
+<article><div class="row"><h1 id="title" class="grow"></h1><button id="fav"></button><button id="copy">复制到…</button><button id="remove">清空</button></div>
+<div class="row" style="margin-top:12px"><button id="imp">导入单套</button><input type="file" hidden id="single" accept=".json"><button id="exp">导出单套</button><span class="muted">JSON · 仅含当前配方</span></div>
+<div id="form"></div></article></div>
+<details open><summary>如何安全使用</summary><p>① 先在电脑备份整卡。点击「导入相机配置」，同时选择 XBFXA.BIN、XBFXB.BIN。若卡上只有 v1.0.3 的 XAFXA.BIN、XAFXB.BIN，可导入并转换。优先读取有效的 XBFX，其次才使用 XAFX。校验失败的副本会被标出。</p><p>② 点击「备份原件」保存未经修改的文件。选择槽位编辑。星标控制机内收藏循环，清空或复制前请核对槽号。机身代码按固件原始索引显示，未确认含义的代码建议保持原值。此工具不会连接网络或直接写卡。</p><p>③ 导出 ZIP 至电脑，解压后检查两个 BIN 文件。仅供 v1.0.4 使用。相机关机取卡，确认卡上配置在导入后未改动，再将两个文件一起复制到原卡根目录。保留 XAFX 和启动文件。若需恢复，将编辑后的 XBFX 双副本移到电脑，恢复原备份。</p><p>每次拍摄后重新读取最新配置。导出的配置会保留导入时的全局参数和快捷键。直接关闭页面会丢失未导出的编辑。</p></details><footer>离线运行　·　32 个槽位　·　CRC32 校验　·　不含照片预览或固件安装功能</footer></main>
+<script>
+'use strict';
+const films=['PROVIA','ASTIA','','VELVIA','','SEPIA','','B&W','B&W R','B&W Y','B&W G','PRO NS','PRO NH','CHROME','RA','NC','NN','800T','GR+','GR−','5207','ETERNA','BLEACH','ACROS','P400','E100','G200'];
+const fx=[8,2,1,4,3,1,2,2,10,1],camMax=[1,10,30,18,18,3,4,4,4,4,4,13,13,2],view=b=>new DataView(b.buffer,b.byteOffset,b.byteLength),num=(b,i)=>view(b).getUint32(i,true),put=(b,i,n)=>view(b).setUint32(i,n,true);
+function crc(b){let x=-1;for(const c of b){x^=c;for(let i=0;i<8;i++)x=(x>>>1)^((x&1)?0xedb88320:0)}return (x^-1)>>>0}
+function check(q,s){if(!q)throw Error(s)}
+function seal(b){put(b,b.length-4,crc(b.subarray(0,-4)));return b}
+function slot(b,i){return [...b.slice(282+i*14,296+i*14),b[759+i],...b.slice(856+i*16,872+i*16)]}
+function valid(r){return Array.isArray(r)&&r.length===31&&r.every((v,i)=>Number.isInteger(v)&&v>=0&&v<=[...fx,26,4,1,1,6,...camMax,255,255][i])&&!!films[r[10]]&&(!r[15]||r[16]!==2)}
+function setSlot(b,i,r){check(valid(r)&&Number.isInteger(i)&&i>=0&&i<32,'配方参数超出范围');b.set(r.slice(0,14),282+14*i);b[759+i]=r[14];b.set(r.slice(15),856+16*i);if(!r[12])star(b,i,false)}
+function star(b,i,on){put(b,1368,on?num(b,1368)|(1<<i):num(b,1368)&~(1<<i))}
+function checked(b){
+ const a=b.length===1372;
+ check((a||b.length===1392)&&num(b,0)===(a?0x414d4658:0x424d4658),'文件类型或长度不符');
+ check(crc(b.slice(0,-4))===num(b,b.length-4),'CRC32 校验失败');
+ const ok=(p,max)=>max.every((m,i)=>b[p+i]<=m);
+ check(films[b[8]]&&ok(9,[4,1,32])&&ok(791,[1,6,2,1,3,2,23,2])&&b.slice(732,791).every(x=>x<=6)&&b.slice(799,853).every(x=>x<=13),'全局设置异常');
+ for(let i=0;i<27;i++)check(ok(12+10*i,fx),'胶片设置异常');
+ for(let i=0;i<32;i++)check(valid(slot(b,i)),'槽位 R'+(i+1)+' 数据异常');
+ if(!a)check(ok(1372,[10,10,10,10,10,10,10,1,3,2,31,127,2,2])&&b[1382]&&b[1383],'快捷设置异常');
+ return b
+}
+function convert(b){checked(b);if(b.length===1392)return b.slice();let d=new Uint8Array(1392);d.set(b.slice(0,1368));d[3]=66;d[1380]=1;d[1382]=31;d[1383]=127;return checked(seal(d))}
+function choose(files){
+ let good=[],errors=[];
+ for(const f of files){try{checked(f.b);check(/^X[AB]FX[AB]\.BIN$/i.test(f.name)&&f.name.toUpperCase()[1]===String.fromCharCode(f.b[3]),'文件名与版本不符');good.push(f)}catch(e){errors.push(f.name+' '+e.message)}}
+ check(good.length,errors.join(' / ')||'请导入配置');
+ let pick=good[0];for(const f of good.slice(1)){
+ if(f.b.length!==pick.b.length){if(f.b.length>pick.b.length)pick=f;continue}
+ let delta=(num(f.b,4)-num(pick.b,4))|0;
+ check(delta!==-2147483648&&(delta!==0||f.b.every((v,i)=>v===pick.b[i])),'版本号冲突，请先核实文件来源');
+ if(delta>0)pick=f}
+ return {pick,errors}
+}
+function pair(b){let a=b.slice(),c=b.slice();put(a,4,num(b,4)+1);put(c,4,num(b,4)+2);return {'XBFXA.BIN':checked(seal(a)),'XBFXB.BIN':checked(seal(c))}}
+function archive(files){
+ let blocks=[],directory=[],offset=0;
+ for(let [name,b] of Object.entries(files)){
+ let n=new TextEncoder().encode(name),h=new Uint8Array(30+n.length),d=new Uint8Array(46+n.length);
+ put(h,0,0x04034b50);h[4]=20;h[7]=8;h[12]=33;put(h,14,crc(b));put(h,18,b.length);put(h,22,b.length);h[26]=n.length;h.set(n,30);
+ put(d,0,0x02014b50);d[4]=20;d.set(h.slice(4,30),6);put(d,42,offset);d.set(n,46);directory.push(d);blocks.push(h,b);offset+=h.length+b.length}
+ let end=new Uint8Array(22);put(end,0,0x06054b50);end[8]=end[10]=directory.length;put(end,12,directory.reduce((a,b)=>a+b.length,0));put(end,16,offset);return new Blob([...blocks,...directory,end],{type:'application/zip'})
+}
+
+const $=id=>document.getElementById(id),seq=(n,start=0)=>Array.from({length:n},(_,i)=>i+start),rn=i=>'R'+String(i+1).padStart(2,'0'),tone=['机身',...seq(13).map(i=>(i/2-2).toFixed(1))],strength=['关闭','弱','强'],yn=['关','开'];
+let b=new Uint8Array(1392),i=0,historyStack=[],originals=null,only=false,dirty=false,source='演示模式',warn='',backed=false;
+b.set([88,70,77,66]);b[1380]=1;b[1382]=31;b[1383]=127;
+function fresh(f=0){return [...Array(10).fill(0),f,0,1,1,0,0,1,0,9,9,0,2,2,2,2,2,0,0,0,0,0]}
+;[18,15,20,19].forEach((x,j)=>setSlot(b,j,fresh(x)));star(b,0,true);star(b,1,true);seal(b);
+function change(fn){let next=b.slice();fn(next);checked(seal(next));historyStack.push(b);if(historyStack.length>100)historyStack.shift();b=next;dirty=true;render()}
+function edit(fn){change(n=>{let r=slot(n,i);fn(r);setSlot(n,i,r)})}
+function download(blob,name){let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)}
+function render(){
+ let r=slot(b,i),used=r[12],mask=num(b,1368),fav=(mask>>>i)&1,count=0;
+ $('list').replaceChildren();for(let j=0;j<32;j++){let s=slot(b,j),f=mask>>>j&1;if(s[12])count++;if(only&&!f&&i!==j)continue;
+ let el=document.createElement('button');el.className=i===j?'current':'';el.innerHTML='<b>'+rn(j)+'</b><span class="grow">'+(s[12]?films[s[10]]:'空槽')+'</span>'+(f?'<span class="gold">★</span>':'');el.onclick=()=>{i=j;render()};$('list').append(el)}
+ $('msg').textContent=source+'　·　'+count+'/32 已用'+(dirty?'　·　已修改':'');
+ $('title').textContent=rn(i)+'　'+(used?films[r[10]]:'空槽');$('fav').textContent=fav?'★ 已收藏':'☆ 收藏';$('filter').textContent=only?'全部显示':'仅收藏';
+ $('undo').disabled=!historyStack.length;$('backup').disabled=!originals;$('save').disabled=!originals;
+ for(let id of ['fav','copy','remove','exp'])$(id).disabled=!used;
+ let root=$('form');root.replaceChildren();
+ if(!used){root.innerHTML='<div id="blank"><h2>这里还没有配方</h2><p>新建一套，或从其他槽位复制。</p><button id="create" class="primary">新建配方</button></div>';$('create').onclick=()=>edit(x=>x.splice(0,31,...fresh()));return}
+ function section(name,fields){let h=document.createElement('h3');h.textContent=name;let grid=document.createElement('div');grid.className='grid';root.append(h,grid);for(let [p,label,opts] of fields){let l=document.createElement('label');l.textContent=label;let s=document.createElement('select');opts.forEach((v,k)=>{if(v!==''&&v!==null)s.add(new Option(v,k,false,k===r[p]))});s.onchange=()=>{edit(x=>x[p]=+s.value);document.getElementById('f'+p)?.focus({preventScroll:true})};s.id='f'+p;l.append(s);grid.append(l)}}
+ section('胶片与构图',[[10,'胶片模拟',films],[11,'画幅',['3:2','2.35:1','2.39:1','65:24','17:6']],[28,'增距',['35 mm','50 mm','70 mm']],[13,'遮幅',yn],[26,'高光扩展',tone],[27,'阴影扩展',tone]]);
+ section('质感与效果',[[0,'颗粒强度',seq(9)],[1,'颗粒大小',['小','中','大']],[2,'颗粒纹理',['柔和','粗糙']],[3,'光晕',seq(5)],[4,'漏光',seq(4)],[5,'漏光方向',['左','右']],[6,'色彩效果',strength],[7,'彩色效果蓝色',strength],[8,'清晰度',[0,1,2,3,4,5,-1,-2,-3,-4,-5]],[9,'超精细 JPEG',yn],[14,'柔化',['关闭','黑柔 1/8','黑柔 1/4','黑柔 1/2','白柔 1/8','白柔 1/4','白柔 1/2']]]);
+ section('机身设置',[[15,'调用机身参数',['保持当前','随配方读取']],...(r[15]?[[16,'白平衡代码',seq(11).map(x=>x===2?null:x===3?'3 · 色温':x)],[17,'色温索引',seq(31)],[18,'白平衡偏移 R',seq(19,-9)],[19,'白平衡偏移 B',seq(19,-9)],[20,'动态范围代码',seq(4)],...['色彩','锐度','高光','阴影','降噪'].map((x,j)=>[21+j,x+'代码',seq(5)])]:[])])
+}
+$('fav').onclick=()=>change(n=>star(n,i,!(num(n,1368)>>>i&1)));
+$('remove').onclick=()=>{if(confirm('清空 '+rn(i)+'？'))edit(r=>r.fill(0))};
+$('filter').onclick=()=>{only=!only;render()};$('undo').onclick=()=>{b=historyStack.pop();dirty=true;render()};
+$('copy').onclick=()=>{let j=Number(prompt('复制到哪个槽位？输入 1 至 32'))-1;if(j===-1)return;if(!Number.isInteger(j)||j<0||j>31||j===i)return alert('请选择其他有效槽位');if(slot(b,j)[12]&&!confirm('覆盖 '+rn(j)+'？'))return;let r=slot(b,i);i=j;only=false;edit(x=>x.splice(0,31,...r))};
+$('open').onclick=()=>$('files').click();$('files').onchange=async e=>{try{
+ let fs=[...e.target.files];check(fs.length&&fs.length<=4&&fs.every(f=>f.size<=2048&&/^X[AB]FX[AB]\.BIN$/i.test(f.name)),'请选择最多四个原始配置 BIN 文件');check(new Set(fs.map(f=>f.name.toUpperCase())).size===fs.length,'请勿混用同名文件');
+ let all=await Promise.all(fs.map(async f=>({name:f.name.toUpperCase(),b:new Uint8Array(await f.arrayBuffer())})));
+ let {pick,errors}=choose(all);if(dirty&&!confirm('载入将替换本页尚未保存的修改，继续？'))return;
+ b=convert(pick.b);originals=Object.fromEntries(all.map(f=>[f.name,f.b]));historyStack=[];dirty=only=backed=false;i=0;
+ source=pick.name+' · 序号 '+num(b,4);warn=errors.join(' / ');$('notice').textContent=(warn?'已跳过 '+warn+'。':'')+(all.filter(f=>f.name[1]===pick.name[1]).length<2?'仅导入一份同版配置，请确认没有更新的另一份。':'')+(pick.b.length===1372?'已在内存中转换到 v1.0.4。':'已校验有效配置。')+'导出前请先备份原件。';render()
+ }catch(err){alert(err.message)}finally{e.target.value=''}};
+$('backup').onclick=()=>{download(archive(originals),'X100T-original-'+Date.now()+'.zip');backed=true};
+$('save').onclick=()=>{if(!backed)return alert('请先点击「备份原件」，确认文件已保存。');if(!confirm('确认已保存原件并使用最新配置？将导出两个 v1.0.4 副本。'))return;download(archive(pair(b)),'X100T-edited-'+Date.now()+'.zip');dirty=false;render()};
+$('exp').onclick=()=>download(new Blob([JSON.stringify({format:'X100T-R1',data:slot(b,i)})],{type:'application/json'}),rn(i)+'.json');
+$('imp').onclick=()=>$('single').click();$('single').onchange=async e=>{try{let file=e.target.files[0];check(file&&file.size<8192,'配方过大');let obj=JSON.parse(await file.text());check(obj.format==='X100T-R1'&&valid(obj.data)&&obj.data[12]===1,'无效的单套配方');if(!slot(b,i)[12]||confirm('替换 '+rn(i)+'？'))edit(x=>x.splice(0,31,...obj.data))}catch(err){alert(err.message)}finally{e.target.value=''}};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=true}};render();
+</script></html>
