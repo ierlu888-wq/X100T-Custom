@@ -49,12 +49,12 @@
 
 | 文件 | 大小 | SHA-256 |
 | --- | ---: | --- |
-| `dist/X100T-v104-FastBoot-Menu6Fix.zip` | 87,876 B | `9e98c96a011dc4bb82633a3c053cbeec2b603fda8e7da43937658870f7ec8d40` |
-| `dist/X100T-v104-Menu6-Update.zip` | 54,982 B | `e5143a6648676d729624750127d5d8c9bc4fef6847ee3e27448cc52bcdd5a1c2` |
+| `dist/X100T-v104-FastBoot-Menu6Fix.zip` | 87,878 B | `2805b7d6d25e93cc4de28801833583ff78524113fdfe2fc3da39bbc0ea617a88` |
+| `dist/X100T-v104-Menu6-Update.zip` | 54,984 B | `403960c48ae8ff018a674edc81b291d505ad88bcfcb3125e11ff2221b0ac2cbc` |
 | `ffboot.bin` | 1,488 B | `a74569eb3ca2a8b58ba4ac023c8b39707c25619cc10a4ef30c70acf59114ea3e` |
 | `ffsys.bin` | 1,024 B | `385b6ae154b9b805802f52ee9c2ee7291bcdcb752a57ed40e7cda1d5f73c3765` |
 | `FM_EXR2.BIN` | 56,476 B | `8a73a2988c83d6940d37d3174412a00df1e3493650c42fed271427ca2a0fc500` |
-| `FUJIMOD/SYSTEM/STORE/13294D21.C2A` | 67,532 B | `13294d21c2a4f378a325d5055eeea874f953081ccfbb5e116ec44ffaf05df281` |
+| `FUJIMOD/SYSTEM/STORE/5F6D6E53.BE5` | 67,536 B | `5f6d6e53be5f90e49f264781b0c42e66dc97ea78b77ba99b7e103c0a01429970` |
 
 ## 许可
 
