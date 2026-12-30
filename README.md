@@ -40,7 +40,7 @@
 - **FastBoot 极速增量启动**：升级包从 9.3 MB 缩至 **~86 KB**（缩小 100×+），LZ4 多级补丁秒加载，支持 54 KB 增量更新。
 - **7 枚实体快捷键自定义**：`Fn1` / 上 / 左 / 右 / 下 / `Fn6(DEL)` / `Fn7(Wi-Fi)` 自由映射 10 项扩展功能。
 - **拍摄菜单第 6 页重构 + Menu6Fix**：精简为 1 页 7 行（6 大逻辑分组零滚动），彻底修复切换子菜单时的闪屏与空白弹窗。
-- **三屏联动黑红斜杠 HUD**：新增左上角黑红双斜杠「扩展标识」（关 / 斜杠角标 / 版本号 / 全部）与底部 3 档提示胶囊，遮幅/亮框/HUD 全面适配 LCD / EVF / OVF；遮幅自动避让 LCD 顶部 42px 与底部 48px 参数栏。
+- **三屏联动黑红斜杠 HUD + 半透明 Q 菜单**：新增左上角黑红双斜杠「扩展标识」（关 / 斜杠角标 / 版本号 / 全部）、底部 3 档提示胶囊，以及可在「界面与显示」一键切换的 **「Q 菜单半透明（关 / 开）」**（透出实时取景画面）；遮幅自动避让 LCD 顶部 42px 与底部 48px 参数栏。
 - **配方收藏快切 & GR- 暖红**：32 槽加星收藏轮切、快切可选「仅色彩 / 完整」、切胶片草稿隔离、GR 负片新增 3 档暖红（白点零漂移）、XBFX 双副本 CRC32 容错保护。
 
 ---
@@ -49,12 +49,12 @@
 
 | 文件 | 大小 | SHA-256 |
 | --- | ---: | --- |
-| `dist/X100T-v104-FastBoot-Menu6Fix.zip` | 87,878 B | `2805b7d6d25e93cc4de28801833583ff78524113fdfe2fc3da39bbc0ea617a88` |
-| `dist/X100T-v104-Menu6-Update.zip` | 54,984 B | `403960c48ae8ff018a674edc81b291d505ad88bcfcb3125e11ff2221b0ac2cbc` |
+| `dist/X100T-v104-FastBoot-Menu6Fix.zip` | 92,208 B | `bf0b5d676bb59acddc1addb944188d32c53dc3b8a5cba6b754fd4e35114a7fd6` |
+| `dist/X100T-v104-Menu6-Update.zip` | 59,314 B | `d663198e488f586b8e4eee2256e080a225e37d1cb32fb262fa34c408c8869f00` |
 | `ffboot.bin` | 1,488 B | `a74569eb3ca2a8b58ba4ac023c8b39707c25619cc10a4ef30c70acf59114ea3e` |
 | `ffsys.bin` | 1,024 B | `385b6ae154b9b805802f52ee9c2ee7291bcdcb752a57ed40e7cda1d5f73c3765` |
 | `FM_EXR2.BIN` | 56,476 B | `8a73a2988c83d6940d37d3174412a00df1e3493650c42fed271427ca2a0fc500` |
-| `FUJIMOD/SYSTEM/STORE/5F6D6E53.BE5` | 67,536 B | `5f6d6e53be5f90e49f264781b0c42e66dc97ea78b77ba99b7e103c0a01429970` |
+| `FUJIMOD/SYSTEM/STORE/9AFD5117.427` | 72,640 B | `9afd51174276b1e131ea5e9a3c409168497781a9ec67cfcbc3572b49f4118e26` |
 
 ## 许可
 
